@@ -1,0 +1,17 @@
+# Veri seti ve ham görüntüler kesinlikle GitHub'a yüklenmez (Bölüm 18.5)
+data/
+Fluo-N2DH-GOWT1/
+Fluo-N2DH-GOWT1.zip
+*.tif
+*.tiff
+
+# Ham görüntü içeren rapor figürleri ve geçici çıktılar
+report_figures/
+outputs/
+colab_outputs_for_report.zip
+
+# Python & Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store

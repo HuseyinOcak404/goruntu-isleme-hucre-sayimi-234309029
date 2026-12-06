@@ -1,0 +1,19 @@
+Deney_ID,Yogunluk,Filtre,Segmentasyon,Morfoloji,Parametreler,Aciklama,Count_MAE,Count_RMSE,Bias,Mean_Time_ms
+E01,none,none,otsu,none,min_area=0,Baseline: Otsu + CCL,929.5,937.0569,929.5,3.26
+E02,none,none,otsu,close_open,morph_ksize=5; min_area=300; fill_holes=True,Orijinal + Morfoloji,8.8,8.9554,-8.8,48.88
+E03,contrast_stretch,none,otsu,close_open,p_low=1.0; p_high=99.5; morph_ksize=5; min_area=300; fill_holes=True,Contrast Stretching etkisi,7.4,7.5498,-7.4,60.01
+E04,hist_eq,none,otsu,close_open,morph_ksize=5; min_area=300; fill_holes=True,Histogram Equalization etkisi,21.9,21.9249,-21.9,24.27
+E05,clahe,none,otsu,close_open,clip_limit=2.0; tile_grid=8; morph_ksize=5; min_area=300; fill_holes=True,CLAHE etkisi,7.0,7.0852,-7.0,50.98
+E06,hist_match,none,otsu,close_open,morph_ksize=5; min_area=300; fill_holes=True,Histogram Matching (Dev Ref),9.3,9.3648,-9.3,55.49
+E07,contrast_stretch,gaussian,otsu,close_open,p_low=1.0; p_high=99.5; filter_ksize=3; morph_ksize=5; min_area=300; fill_holes=True,Gaussian 3x3,9.5,9.6695,-9.5,63.4
+E08,contrast_stretch,gaussian,otsu,close_open,p_low=1.0; p_high=99.5; filter_ksize=5; morph_ksize=5; min_area=300; fill_holes=True,Gaussian 5x5,10.0,10.2078,-10.0,60.17
+E09,contrast_stretch,median,otsu,close_open,p_low=1.0; p_high=99.5; filter_ksize=5; morph_ksize=5; min_area=300; fill_holes=True,Median 5x5,11.4,11.679,-11.4,59.29
+E10,contrast_stretch,unsharp,otsu,close_open,p_low=1.0; p_high=99.5; filter_ksize=5; sharp_alpha=1.5; morph_ksize=5; min_area=300; fill_holes=True,Unsharp Mask keskinleştirme,6.9,7.0214,-6.9,61.62
+E11,contrast_stretch,gaussian,fixed,close_open,p_low=1.0; p_high=99.5; filter_ksize=5; fixed_thresh=45; morph_ksize=5; min_area=300; fill_holes=True,Sabit Eşikleme (T=45),6.6,6.7528,-6.6,60.01
+E12,contrast_stretch,gaussian,adaptive,close_open,p_low=1.0; p_high=99.5; filter_ksize=5; adapt_block=81; adapt_c=-8; morph_ksize=5; min_area=300; fill_holes=True,"Adaptif Eşikleme (81, C=-8)",2.3,2.6268,-2.3,80.81
+E13,contrast_stretch,gaussian,li,close_open,p_low=1.0; p_high=99.5; filter_ksize=5; morph_ksize=5; min_area=300; fill_holes=True,Li Minimum Cross-Entropy,4.5,4.7645,-4.5,62.26
+E14,contrast_stretch,gaussian,kmeans,close_open,p_low=1.0; p_high=99.5; filter_ksize=5; kmeans_k=3; kmeans_fg=2; morph_ksize=5; min_area=300; fill_holes=True,"K-Means (k=3, üst 2 küme)",6.8,6.8702,-6.8,70.13
+E15,contrast_stretch,gaussian,otsu,close_open_watershed,p_low=1.0; p_high=99.5; filter_ksize=5; morph_ksize=5; min_area=300; fill_holes=True; ws_min_dist=20; ws_sigma=2.0,Aday Pipeline A (Otsu + WS),9.9,10.0946,-9.9,283.41
+E16,contrast_stretch,gaussian,li,close_open_watershed,p_low=1.0; p_high=99.5; filter_ksize=5; morph_ksize=5; min_area=300; fill_holes=True; ws_min_dist=20; ws_sigma=2.0,Aday Pipeline B (Li + WS),4.8,4.9193,-4.8,218.34
+E17,contrast_stretch,median,adaptive,close_open_watershed,p_low=1.0; p_high=99.5; filter_ksize=5; adapt_block=81; adapt_c=-8; morph_ksize=5; min_area=300; fill_holes=True; ws_min_dist=20; ws_sigma=2.0,Aday Pipeline C (Adaptive + WS),2.7,2.9155,-2.7,234.25
+E18,contrast_stretch,median,kmeans,close_open_watershed,p_low=1.0; p_high=99.5; filter_ksize=5; kmeans_k=3; kmeans_fg=2; morph_ksize=5; min_area=300; fill_holes=True; ws_min_dist=20; ws_sigma=2.0,Aday Pipeline D (K-Means + WS),31.7,33.3182,30.7,307.07

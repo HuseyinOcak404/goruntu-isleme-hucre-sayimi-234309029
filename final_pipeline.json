@@ -1,0 +1,36 @@
+{
+  "student_id": "234309029",
+  "seed": 11055,
+  "hist_match_ref_frame": "t018.tif",
+  "baseline": {
+    "name": "Baseline (Otsu + CCL)",
+    "intensity": "none",
+    "filter": "none",
+    "segmentation": "otsu",
+    "morphology": "none",
+    "params": {
+      "min_area": 0
+    }
+  },
+  "final_pipeline": {
+    "exp_id": "E17",
+    "intensity": "contrast_stretch",
+    "filter": "median",
+    "segmentation": "adaptive",
+    "morphology": "close_open_watershed",
+    "params": {
+      "p_low": 1.0,
+      "p_high": 99.5,
+      "filter_ksize": 5,
+      "adapt_block": 81,
+      "adapt_c": -8,
+      "morph_ksize": 5,
+      "min_area": 300,
+      "fill_holes": true,
+      "ws_min_dist": 20,
+      "ws_sigma": 2.0
+    },
+    "note": "Aday Pipeline C (Adaptive + WS)",
+    "pipeline_name": "Pipeline A (E17: adaptive + median + WS)"
+  }
+}

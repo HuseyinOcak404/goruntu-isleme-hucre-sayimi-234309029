@@ -1,0 +1,4 @@
+Pipeline,Short_Name,Source_Exp_ID,Validation_MAE,Validation_RMSE,Validation_Bias,Ortalama_Sure_ms,Val_Predictions,Secim
+Pipeline A (E17: adaptive + median + WS),Pipeline A,E17,1.6,2.2804,-1.6,231.64,"[20, 20, 21, 21, 20]",SECILDI (Nihai Pipeline)
+Pipeline B (E16: li + gaussian + WS),Pipeline B,E16,2.8,3.3466,-2.8,218.22,"[18, 19, 19, 20, 20]",Elendi
+Pipeline C (E15: otsu + gaussian + WS),Pipeline C,E15,7.2,7.8486,-7.2,206.07,"[10, 16, 16, 16, 16]",Elendi
